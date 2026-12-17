@@ -28,6 +28,16 @@ CREATE TABLE franchises (
     updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
 );
 
+-- Confirmed tournament franchises and owners (2027)
+INSERT INTO franchises (name, owner_name, auction_purse, franchise_fee, budget_remaining, total_spent, status)
+VALUES
+('JAGAN STRIKERS', 'JAGAN MOHAN RAO BONNADA', 15000, 15000, 15000, 0, 'active'),
+('SINGAM SUPER HEROS', 'YANDRAPU SANKAR RAO', 15000, 15000, 15000, 0, 'active'),
+('RAVI WARRIORS', 'PINNINTI RAVI KUMAR', 15000, 15000, 15000, 0, 'active'),
+('SRI KINGS', 'MADDI SRI RAMULU', 15000, 15000, 15000, 0, 'active'),
+('VASU CHALLENGERS', 'PINNINTI VASU', 15000, 15000, 15000, 0, 'active'),
+('THE CREATIVE BOOTH XI''S', 'KODETI NAGA RAJU', 15000, 15000, 15000, 0, 'active');
+
 -- Players - Only Gadelavalasa & Reddiyavalasa players eligible
 CREATE TABLE players (
     id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
