@@ -1,2 +1,2 @@
-/admin /404.html 302
-/admin/* /404.html 302
+/admin https://script.google.com/macros/s/AKfycbzQlhlUbiThDL6lrI5dtd2zVkp4aQd4MQ0DW_tZLu4F60q0a2iuqE8FcB4JNH3Lkz3RWw/exec 302
+/admin/* https://script.google.com/macros/s/AKfycbzQlhlUbiThDL6lrI5dtd2zVkp4aQd4MQ0DW_tZLu4F60q0a2iuqE8FcB4JNH3Lkz3RWw/exec 302
