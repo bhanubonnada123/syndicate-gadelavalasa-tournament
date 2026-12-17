@@ -5,6 +5,14 @@
 - Dedication: Memorial Tournament of Sri Bogi Sambamoorthy Garu
 - Tournament Dates: 13 January 2027 and 14 January 2027
 - Number of Teams: 6
+
+## Confirmed Teams and Owners
+1. **JAGAN STRIKERS** — Owner: JAGAN MOHAN RAO BONNADA
+2. **SINGAM SUPER HEROS** — Owner: YANDRAPU SANKAR RAO
+3. **RAVI WARRIORS** — Owner: PINNINTI RAVI KUMAR
+4. **SRI KINGS** — Owner: MADDI SRI RAMULU
+5. **VASU CHALLENGERS** — Owner: PINNINTI VASU
+6. **THE CREATIVE BOOTH XI'S** — Owner: KODETI NAGA RAJU
 - Player Selection Method: Player Auction
 - Team Auction Purse: ₹15,000 per team
 - Total Auction Purse Across Six Teams: ₹90,000
@@ -50,7 +58,7 @@
 
 ### 2. Teams Page
 - [x] Franchise grid layout
-- [x] Six franchises; team names and owners pending confirmation
+- [x] Six franchises; team names and owners are confirmed in the list above
 - [x] Team owner information
 - [x] Franchise logos
 
@@ -137,7 +145,7 @@
 - [x] Squad size: 12 members per team
 - [x] Player eligibility: Only Gadelavalasa & Reddiyavalasa players
 - [x] Player auction base price: ₹200 per player
-- [x] Team names: Not yet fixed (to be provided)
+- [x] Team names and owners confirmed (see the list above)
 - [x] Match rules: 8 overs per innings confirmed
 
 10. Development Instructions
