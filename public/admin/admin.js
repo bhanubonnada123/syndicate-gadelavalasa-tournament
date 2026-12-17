@@ -109,12 +109,12 @@ class PlayerManager {
 class FranchiseManager {
     constructor() {
         this.franchises = [
-            { id: 1, name: 'Gadelavalasa', owner: 'Owner A', budget_remaining: 15000, total_spent: 0 },
-            { id: 2, name: 'Reddiyavalasa', owner: 'Owner B', budget_remaining: 15000, total_spent: 0 },
-            { id: 3, name: 'Team C', owner: 'Owner C', budget_remaining: 15000, total_spent: 0 },
-            { id: 4, name: 'Team D', owner: 'Owner D', budget_remaining: 15000, total_spent: 0 },
-            { id: 5, name: 'Team E', owner: 'Owner E', budget_remaining: 15000, total_spent: 0 },
-            { id: 6, name: 'Team F', owner: 'Owner F', budget_remaining: 15000, total_spent: 0 }
+            { id: 1, name: 'JAGAN STRIKERS', owner: 'JAGAN MOHAN RAO BONNADA', budget_remaining: 15000, total_spent: 0 },
+            { id: 2, name: 'SINGAM SUPER HEROS', owner: 'YANDRAPU SANKAR RAO', budget_remaining: 15000, total_spent: 0 },
+            { id: 3, name: 'RAVI WARRIORS', owner: 'PINNINTI RAVI KUMAR', budget_remaining: 15000, total_spent: 0 },
+            { id: 4, name: 'SRI KINGS', owner: 'MADDI SRI RAMULU', budget_remaining: 15000, total_spent: 0 },
+            { id: 5, name: 'VASU CHALLENGERS', owner: 'PINNINTI VASU', budget_remaining: 15000, total_spent: 0 },
+            { id: 6, name: 'THE CREATIVE BOOTH XI\\'S', owner: 'KODETI NAGA RAJU', budget_remaining: 15000, total_spent: 0 }
         ];
     }
 
