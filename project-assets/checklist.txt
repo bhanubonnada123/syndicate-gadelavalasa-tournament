@@ -16,7 +16,13 @@ What you need to provide:
 - [ ] Syndicate logo
 - [ ] Tournament poster
 - [ ] Tournament rules document
-- [ ] Franchise names & owners
+- [x] Franchise names & owners confirmed
+  1. JAGAN STRIKERS — JAGAN MOHAN RAO BONNADA
+  2. SINGAM SUPER HEROS — YANDRAPU SANKAR RAO
+  3. RAVI WARRIORS — PINNINTI RAVI KUMAR
+  4. SRI KINGS — MADDI SRI RAMULU
+  5. VASU CHALLENGERS — PINNINTI VASU
+  6. THE CREATIVE BOOTH XI'S — KODETI NAGA RAJU
 - [ ] 6 Franchise logos
 - [ ] Stadium/photos
 - [ ] Sponsor logos
