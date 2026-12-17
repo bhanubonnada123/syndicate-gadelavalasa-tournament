@@ -18,3 +18,12 @@ Work in progress. The organizer will provide additional requirements before the 
 - Eligibility: Gadelavalasa and Reddiyavalasa residents
 
 The repository is private. Player registration data must stay in the organizer’s private Google Sheet and must never be committed here.
+
+## Confirmed teams and owners
+
+1. **JAGAN STRIKERS** — Owner: JAGAN MOHAN RAO BONNADA
+2. **SINGAM SUPER HEROS** — Owner: YANDRAPU SANKAR RAO
+3. **RAVI WARRIORS** — Owner: PINNINTI RAVI KUMAR
+4. **SRI KINGS** — Owner: MADDI SRI RAMULU
+5. **VASU CHALLENGERS** — Owner: PINNINTI VASU
+6. **THE CREATIVE BOOTH XI'S** — Owner: KODETI NAGA RAJU
