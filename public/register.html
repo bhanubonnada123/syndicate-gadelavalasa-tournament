@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player Registration | Syndicate Gadelavalasa 2027</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+        <div class="logo-container">
+            <img src="../project-assets/tournament/logo.png" alt="Syndicate Gadelavalasa" class="logo">
+        </div>
+        <p class="loader-text">PLAYER REGISTRATION</p>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo-link">
+                <img src="../project-assets/tournament/logo.png" alt="Syndicate Gadelavalasa" class="logo-img">
+                <span class="logo-text">SYNDICATE GADELAVALASA</span>
+            </a>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="teams.html" class="nav-link">Teams</a>
+                <a href="fixtures.html" class="nav-link">Fixtures</a>
+                <a href="live-scores.html" class="nav-link">Live Scores</a>
+                <a href="points.html" class="nav-link">Points Table</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="register.html" class="nav-link active">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="registration-page">
+        <div class="container">
+            <div class="registration-hero">
+                <h1>PLAYER REGISTRATION</h1>
+                <p>Syndicate Gadelavalasa Memorial Cricket Tournament 2027</p>
+                <p style="color: var(--gold); font-weight: 700;">Deadline: 27 December 2026 | Fee: ₹200</p>
+            </div>
+
+            <div class="form-container">
+                <form id="player-registration" novalidate>
+                    <div class="form-group">
+                        <label class="form-label">Player Full Name <span class="required">*</span></label>
+                        <input type="text" name="name" class="form-input" autocomplete="name" required maxlength="100" placeholder="Enter player name">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Player Phone Number <span class="required">*</span></label>
+                        <input type="tel" name="phone" class="form-input" autocomplete="tel" inputmode="tel" required pattern="[0-9+() -]{10,16}" placeholder="10-digit mobile number">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group-half">
+                            <label class="form-label">Village Name <span class="required">*</span></label>
+                            <select name="village" id="village-select" class="form-input" required>
+                                <option value="">Select village</option>
+                                <option value="Gadelavalasa">Gadelavalasa</option>
+                                <option value="Reddiyavalasa">Reddiyavalasa</option>
+                            </select>
+                        </div>
+                        <div class="form-group-half" id="street-field" style="display: none;">
+                            <label class="form-label">Street Name <span class="required">*</span></label>
+                            <select name="street" class="form-input">
+                                <option value="">Select street</option>
+                                <option value="BC Colony">BC Colony</option>
+                                <option value="SC Colony">SC Colony</option>
+                                <option value="Pedda Veedhi">Pedda Veedhi</option>
+                                <option value="Kotha Veedhi">Kotha Veedhi</option>
+                                <option value="Nadimi Veedhi">Nadimi Veedhi</option>
+                                <option value="Ramayyapeta">Ramayyapeta</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Payment Option <span class="required">*</span></label>
+                        <select name="payment-option" class="form-input" required>
+                            <option value="">Choose payment option</option>
+                            <option value="cash">Cash to organizer</option>
+                            <option value="pay-later">Pay Later</option>
+                        </select>
+                        <p class="helper-text">Registration fee: ₹200 | Status starts as Pending until organizer verifies receipt.</p>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Complete Registration <i class="fas fa-arrow-right"></i></button>
+                    <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="register-footer">
+        <div class="container">
+            <p>Organised by Syndicate Youth</p>
+            <p>Designed & Developed by <a href="https://thecreativebooth.com" target="_blank">The Creative Booth</a></p>
+        </div>
+    </footer>
+
+    <script>
+        const villageSelect = document.getElementById('village-select');
+        const streetField = document.getElementById('street-field');
+
+        villageSelect.addEventListener('change', function() {
+            if (this.value === 'Gadelavalasa') {
+                streetField.style.display = 'block';
+                streetField.querySelector('select').required = true;
+            } else {
+                streetField.style.display = 'none';
+                streetField.querySelector('select').required = false;
+            }
+        });
+
+        document.getElementById('player-registration').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formMessage = document.getElementById('form-message');
+            formMessage.textContent = 'Connecting to Syndicate Management Sheet...';
+            formMessage.style.color = 'var(--gold)';
+        });
+    </script>
+</body>
+</html>

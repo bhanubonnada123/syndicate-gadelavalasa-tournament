@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Syndicate Gadelavalasa Tournament</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Admin Panel</h2>
+                <p>Syndicate Gadelavalasa</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="sidebar-link active" data-section="dashboard">
+                    <i class="fas fa-tachometer-alt"></i> Dashboard
+                </a>
+                <a href="#" class="sidebar-link" data-section="players">
+                    <i class="fas fa-user-group"></i> Player Registration
+                </a>
+                <a href="registrations.html" class="sidebar-link"><i class="fas fa-money-check-alt"></i> Registrations &amp; Payments</a>
+                <a href="#" class="sidebar-link" data-section="teams">
+                    <i class="fas fa-shield-alt"></i> Teams & Franchises
+                </a>
+                <a href="#" class="sidebar-link" data-section="auction">
+                    <i class="fas fa-gavel"></i> Player Auction
+                </a>
+                <a href="#" class="sidebar-link" data-section="fixtures">
+                    <i class="fas fa-calendar-alt"></i> Fixtures
+                </a>
+                <a href="#" class="sidebar-link" data-section="scores">
+                    <i class="fas fa-futbol"></i> Live Scores
+                </a>
+                <a href="#" class="sidebar-link" data-section="points">
+                    <i class="fas fa-clipboard-list"></i> Points Table
+                </a>
+                <a href="#" class="sidebar-link" data-section="sponsors">
+                    <i class="fas fa-trophy"></i> Sponsors
+                </a>
+                <a href="#" class="sidebar-link" data-section="financials">
+                    <i class="fas fa-chart-line"></i> Financials
+                </a>
+                <a href="#" class="sidebar-link" data-section="announcements">
+                    <i class="fas fa-bullhorn"></i> Announcements
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            <header class="admin-header">
+                <h1>Dashboard</h1>
+                <div class="admin-user">
+                    <span>Admin User</span>
+                    <button id="logout-btn" class="btn btn-secondary">Logout</button>
+                </div>
+            </header>
+
+            <div class="admin-content" id="admin-section">
+                <!-- Dashboard Content -->
+                <div class="dashboard-grid" id="dashboard">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Players Registered</h3>
+                            <span class="card-value">0</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Franchises</h3>
+                            <span class="card-value">6</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Matches Completed</h3>
+                            <span class="card-value">0</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Financial Status</h3>
+                            <span class="card-value">₹0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

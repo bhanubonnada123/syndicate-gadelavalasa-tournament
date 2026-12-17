@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Player Registration &amp; Payments</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="registrations.css">
+</head>
+<body class="registration-admin">
+  <header><div><small>SYNDICATE GADELAVALASA · ADMIN</small><h1>Registrations &amp; payments</h1></div><a href="index.html">← Dashboard</a></header>
+  <main>
+    <div class="admin-notice" id="admin-notice">The private registration data connection is not configured yet. Do not share this page; player contact details are private.</div>
+    <section class="admin-counts" aria-label="Registration and payment totals">
+      <article><span>REGISTERED PLAYERS</span><strong id="count-registered">—</strong></article>
+      <article><span>PAID</span><strong id="count-paid">—</strong></article>
+      <article><span>PAYMENT PENDING</span><strong id="count-pending">—</strong></article>
+      <article><span>PAYMENTS RECEIVED</span><strong id="amount-paid">₹—</strong></article>
+      <article><span>AMOUNT PENDING</span><strong id="amount-pending">₹—</strong></article>
+    </section>
+    <section class="admin-list">
+      <div class="list-head"><h2>Registered players</h2>
+        <div class="filters">
+          <label>Village<select id="filter-village"><option value="all">All villages</option><option>Gadelavalasa</option><option>Reddiyavalasa</option></select></label>
+          <label>Street<select id="filter-street"><option value="all">All streets</option><option>BC COLONY</option><option>SC COLONY</option><option>PEDDA VEEDHI</option><option>KOTHA VEEDHI</option><option>NADIMI VEEDHI</option><option>RAMAYYAPETA</option></select></label>
+          <label>Payment<select id="filter-payment"><option value="all">All statuses</option><option value="pending">Pending</option><option value="paid">Paid</option></select></label>
+        </div>
+      </div>
+      <div class="table-wrap"><table><thead><tr><th>Player</th><th>Village / street</th><th>Phone</th><th>Payment</th><th>Registered</th></tr></thead><tbody id="registration-rows"><tr><td colspan="5" class="empty-row">Connect the private admin data source to load registrations.</td></tr></tbody></table></div>
+    </section>
+  </main>
+  <script src="../config.js"></script><script src="registrations.js"></script>
+</body>
+</html>

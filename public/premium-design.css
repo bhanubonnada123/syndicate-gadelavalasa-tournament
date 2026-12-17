@@ -1,0 +1,90 @@
+/* =========================================
+   SYNDICATE GADELAVALASA TOURNAMENT 2027
+   PREMIUM GRAPHICS & UI/UX DESIGN SYSTEM
+   ========================================= */
+
+:root {
+    --navy: #0a123a;
+    --navy-dark: #05081e;
+    --navy-light: #1e2a6a;
+    --gold: #d4af37;
+    --gold-light: #e8c96a;
+    --gold-dark: #b8860b;
+    --red: #c41e3a;
+    --red-light: #e63946;
+    --white: #ffffff;
+    --gray: #f5f5f5;
+    --text-dark: #212529;
+    --text-light: #6c757d;
+
+    --transition-standard: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --shadow-md: 0 10px 30px rgba(0,0,0,0.1);
+    --shadow-gold: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+/* Base Styles & Motion */
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f8f9fa; color: var(--text-dark); }
+
+/* Premium Cards with Glassmorphism Effect */
+.card {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    box-shadow: var(--shadow-md);
+    transition: transform var(--transition-standard), box-shadow var(--transition-standard);
+    padding: 2rem;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Motion: Live Score Pulse */
+.status-live {
+    color: var(--red);
+    font-weight: 800;
+    animation: pulse-glow 2s infinite;
+}
+
+@keyframes pulse-glow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+/* Buttons with Gradient Motion */
+.btn-premium {
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--navy);
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-weight: 800;
+    border: none;
+    cursor: pointer;
+    transition: transform var(--transition-standard), box-shadow var(--transition-standard);
+    box-shadow: var(--shadow-gold);
+}
+
+.btn-premium:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px var(--gold);
+}
+
+/* Tournament Hero Section */
+.hero-premium {
+    background: linear-gradient(135deg, var(--navy-dark), var(--navy));
+    color: var(--white);
+    padding: 6rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-premium::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 100px;
+    background: linear-gradient(to top, #f8f9fa, transparent);
+}
