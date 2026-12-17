@@ -73,88 +73,56 @@ const apiClient = {
     }
 };
 
-// Tournament Data (Sample - will be replaced by API)
+// Confirmed tournament data. Fixtures and results remain empty until approved by the organizer.
 const tournamentData = {
     teams: [
-        { id: 1, name: 'Mumbai Indians', owner: 'Owner A', logo: 'assets/images/team1.jpg' },
-        { id: 2, name: 'Chennai Super Kings', owner: 'Owner B', logo: 'assets/images/team2.jpg' },
-        { id: 3, name: 'Kolkata Knight Riders', owner: 'Owner C', logo: 'assets/images/team3.jpg' },
-        { id: 4, name: 'RCB', owner: 'Owner D', logo: 'assets/images/team4.jpg' },
-        { id: 5, name: 'Delhi Capitals', owner: 'Owner E', logo: 'assets/images/team5.jpg' },
-        { id: 6, name: 'Punjab Kings', owner: 'Owner F', logo: 'assets/images/team6.jpg' }
+        { id: 1, name: 'JAGAN STRIKERS', owner: 'JAGAN MOHAN RAO BONNADA' },
+        { id: 2, name: 'SINGAM SUPER HEROS', owner: 'YANDRAPU SANKAR RAO' },
+        { id: 3, name: 'RAVI WARRIORS', owner: 'PINNINTI RAVI KUMAR' },
+        { id: 4, name: 'SRI KINGS', owner: 'MADDI SRI RAMULU' },
+        { id: 5, name: 'VASU CHALLENGERS', owner: 'PINNINTI VASU' },
+        { id: 6, name: 'THE CREATIVE BOOTH XI\\'S', owner: 'KODETI NAGA RAJU' }
     ],
-
-    fixtures: [
-        { id: 1, team1: 'Mumbai Indians', team2: 'Chennai Super Kings', date: '2026-03-15', venue: 'Mumbai', status: 'upcoming' },
-        { id: 2, team1: 'RCB', team2: 'Delhi Capitals', date: '2026-03-16', venue: 'Bangalore', status: 'upcoming' }
-    ],
-
-    points: [
-        { pos: 1, team: 'Mumbai Indians', matches: 5, won: 4, lost: 1, points: 8, nrr: 1.25 },
-        { pos: 2, team: 'Chennai Super Kings', matches: 5, won: 3, lost: 2, points: 6, nrr: 0.85 }
-    ],
-
-    sponsors: [
-        { name: 'Title Sponsor', logo: 'assets/images/sponsor1.png' },
-        { name: 'Official Sponsor', logo: 'assets/images/sponsor2.png' }
-    ]
+    fixtures: [],
+    points: [],
+    sponsors: []
 };
 
-// Render Functions
+// Render only confirmed franchise details. Team logos are pending.
 function renderTeams() {
     const container = document.getElementById('teams-container');
     if (!container) return;
-
-    container.innerHTML = tournamentData.teams.map(team => `
-        <div class="team-card">
-            <img src="${team.logo}" alt="${team.name}">
-            <h3>${team.name}</h3>
-            <p class="owner">Owner: ${team.owner}</p>
-        </div>
-    `).join('');
+    container.innerHTML = tournamentData.teams.map(team =>
+        '<article class="team-card"><span class="team-number">TEAM ' + String(team.id).padStart(2, '0') +
+        '</span><h3>' + team.name + '</h3><p class="team-owner">OWNER: ' + team.owner + '</p></article>'
+    ).join('');
 }
 
 function renderFixtures() {
     const container = document.getElementById('fixtures-container');
     if (!container) return;
-
-    container.innerHTML = tournamentData.fixtures.map(fixture => `
-        <div class="fixture-item">
-            <div>
-                <strong>${fixture.team1}</strong> vs <strong>${fixture.team2}</strong>
-            </div>
-            <span>${fixture.date} - ${fixture.venue} (${fixture.status})</span>
-        </div>
-    `).join('');
+    container.innerHTML = tournamentData.fixtures.length
+        ? tournamentData.fixtures.map(fixture => '<div class="fixture-item"><strong>' + fixture.team1 +
+          ' vs ' + fixture.team2 + '</strong><span>' + fixture.date + ' · ' + fixture.venue + '</span></div>').join('')
+        : '<p class="pending-info">Fixtures will be published after the organizer confirms the schedule.</p>';
 }
 
 function renderPointsTable() {
     const container = document.getElementById('points-table-body');
     if (!container) return;
-
-    container.innerHTML = tournamentData.points.map(team => `
-        <tr>
-            <td>${team.pos}</td>
-            <td>${team.team}</td>
-            <td>${team.matches}</td>
-            <td>${team.won}</td>
-            <td>${team.lost}</td>
-            <td>${team.points}</td>
-            <td>${team.nrr.toFixed(2)}</td>
-        </tr>
-    `).join('');
+    container.innerHTML = tournamentData.points.length
+        ? tournamentData.points.map(team => '<tr><td>' + team.pos + '</td><td>' + team.team +
+          '</td><td>' + team.matches + '</td><td>' + team.won + '</td><td>' + team.lost +
+          '</td><td>' + team.points + '</td><td>' + Number(team.nrr).toFixed(2) + '</td></tr>').join('')
+        : '<tr><td colspan="7" class="pending-info">The points table will appear after matches begin.</td></tr>';
 }
 
 function renderSponsors() {
     const container = document.getElementById('sponsors-container');
     if (!container) return;
-
-    container.innerHTML = tournamentData.sponsors.map(sponsor => `
-        <div class="sponsor-item">
-            <img src="${sponsor.logo}" alt="${sponsor.name}">
-            <span>${sponsor.name}</span>
-        </div>
-    `).join('');
+    container.innerHTML = tournamentData.sponsors.map(sponsor =>
+        '<div class="sponsor-item"><span>' + sponsor.name + '</span></div>'
+    ).join('');
 }
 
 // Live Score Updates
