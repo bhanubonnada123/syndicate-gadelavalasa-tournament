@@ -1,54 +1,139 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Syndicate Gadelavalasa Cricket Tournament 2027</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="premium-design.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b18">
+  <meta name="description" content="Syndicate Gadelavalasa Cricket Tournament 2027, a memorial tournament honoring Sri Bogi Sambamoorthy Garu.">
+  <title>Syndicate Gadelavalasa Cricket Tournament 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="redesign.css">
+  <link rel="stylesheet" href="tournament.css">
 </head>
 <body>
-    <div id="loader" class="loader">
-        <div class="spinner"></div>
-        <p class="loader-text">SYNDICATE GADELAVALASA</p>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Syndicate Gadelavalasa home">
+      <span class="brand-mark">SG</span>
+      <span class="brand-copy"><b>SYNDICATE</b><small>GADELAVALASA</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#about">Tournament</a>
+      <a href="#teams">Teams</a>
+      <a href="#prizes">Prizes</a>
+      <a class="nav-registration" href="register.html">Player registration <span>↗</span></a>
+      <a href="https://www.instagram.com/syndicategadelavalasa.official/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-topline"><span>OFFICIAL TOURNAMENT</span><img class="hero-syndicate-logo" src="assets/syndicate-logo.jpeg" alt="Syndicate Gadelavalasa logo"></div>
+      <div class="stadium-art" aria-hidden="true">
+        <div class="stadium-lights"></div><div class="stadium-bowl"></div><div class="field"></div>
+        <div class="pitch"></div><div class="ball-trail"></div><div class="cricket-ball"></div>
+      </div>
+      <div class="hero-layout">
+        <figure class="hero-sponsor-photo"><img src="assets/sri-bogi-sambamoorthy.jpeg" alt="Sri Bogi Sambamoorthy Garu"></figure>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="live-dot"></span> TWO DAYS · SIX FRANCHISES · ONE COMMUNITY</p>
+          <p class="memorial-line">MEMORIAL TOURNAMENT OF<strong>SRI BOGI SAMBAMOORTHY GARU</strong></p>
+          <h1 id="hero-title">SYNDICATE<br><em>CRICKET</em><br>TOURNAMENT</h1>
+          <p class="hero-lede"><strong>13 &amp; 14 January 2027</strong>8 overs per innings · Gadelavalasa</p>
+          <p class="hero-sponsor-line"><span>SPONSORED BY</span><strong>BOGI SANKARRAO</strong><b>SARPANCH · GADELAVALASA</b></p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="register.html">REGISTER A PLAYER <span>↗</span></a>
+            <a class="text-link" href="#teams">MEET THE SIX TEAMS <span>↓</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-meta"><span>13—14</span><span class="meta-rule"></span><span>JAN 2027<b>GADELAVALASA</b></span></div>
+        <p><span>TECHNICALLY MANAGED BY <strong>SAI GUNUPURU</strong></span><i> · </i><span>ORGANISED BY <strong>SYNDICATE YOUTH</strong></span><i> · </i><span>TOURNAMENT MANAGED BY <strong>BHANU BONNADA</strong></span></p>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <div class="ticker" aria-label="Tournament details">
+      <div class="ticker-track" aria-hidden="true">
+        <span>SYNDICATE GADELAVALASA</span><b>✳</b><span>13—14 JANUARY 2027</span><b>✳</b><span>8 OVERS PER INNINGS</span><b>✳</b><span>MEMORIAL TOURNAMENT</span><b>✳</b>
+        <span>SYNDICATE GADELAVALASA</span><b>✳</b><span>13—14 JANUARY 2027</span><b>✳</b><span>8 OVERS PER INNINGS</span><b>✳</b><span>MEMORIAL TOURNAMENT</span><b>✳</b>
+      </div>
     </div>
 
-    <header class="header">
-        <div class="container">
-            <a href="index.html" class="logo-link">
-                <img src="../project-assets/tournament/logo.png" alt="Syndicate" class="logo-img">
-                <span class="logo-text">SYNDICATE GADELAVALASA</span>
-            </a>
-            <nav class="main-nav">
-                <a href="index.html" class="nav-link active">Home</a>
-                <a href="teams.html" class="nav-link">Teams</a>
-                <a href="fixtures.html" class="nav-link">Fixtures</a>
-                <a href="register.html" class="nav-link">Register</a>
-            </nav>
+    <section class="intro section-pad reveal" id="about">
+      <div class="section-kicker">THE TOURNAMENT <span> / 2027</span></div>
+      <div class="intro-grid">
+        <h2>Two days.<br><em>One village.</em></h2>
+        <div class="intro-copy">
+          <p>A community cricket celebration in memory of Sri Bogi Sambamoorthy Garu, organised by Syndicate Youth.</p>
+          <a class="under-link" href="https://www.instagram.com/syndicategadelavalasa.official/" target="_blank" rel="noopener noreferrer">FOLLOW TOURNAMENT UPDATES <span>↗</span></a>
         </div>
-    </header>
-
-    <section class="hero-premium">
-        <div class="hero-content animate-slide">
-            <img src="../project-assets/tournament/logo.png" alt="Syndicate" class="hero-logo">
-            <h1 class="hero-title">Cricket Tournament 2027</h1>
-            <p class="hero-subtitle">8 Overs Per Innings • 13-14 January 2027</p>
-            <a href="register.html" class="btn-premium">Register Now</a>
-        </div>
+      </div>
+      <div class="stats-row">
+        <article><strong>06</strong><span>CONFIRMED TEAMS</span></article>
+        <article><strong>08</strong><span>OVERS PER INNINGS</span></article>
+        <article><strong>02</strong><span>TOURNAMENT DAYS</span></article>
+        <article><strong>12</strong><span>PLAYERS PER SQUAD</span></article>
+      </div>
     </section>
 
-    <section class="section">
-        <div class="container">
-            <h2 class="section-title">Tournament Overview</h2>
-            <p class="section-subtitle">Dedicated to the memory of Sri Bogi Sambamoorthy Garu</p>
-        </div>
+    <section class="teams-section section-pad" id="teams">
+      <div class="section-heading reveal">
+        <div><div class="section-kicker">THE FRANCHISES <span> / SIX TEAMS</span></div><h2>Meet the<br><em>teams.</em></h2></div>
+        <p>Six confirmed teams, led by their named owners. Squad announcements will follow the player auction.</p>
+      </div>
+      <div class="team-grid">
+        <article class="team-tile reveal"><span class="tile-no">01</span><span class="tile-emblem team-monogram">JS</span><div class="team-info"><small>TEAM 01</small><h3>JAGAN STRIKERS</h3><p class="team-owner">OWNER <strong>JAGAN MOHAN RAO BONNADA</strong></p></div><span class="tile-arrow" aria-hidden="true">↗</span></article>
+        <article class="team-tile reveal"><span class="tile-no">02</span><span class="tile-emblem team-monogram">SS</span><div class="team-info"><small>TEAM 02</small><h3>SINGAM SUPER HEROS</h3><p class="team-owner">OWNER <strong>YANDRAPU SANKAR RAO</strong></p></div><span class="tile-arrow" aria-hidden="true">↗</span></article>
+        <article class="team-tile reveal"><span class="tile-no">03</span><span class="tile-emblem team-monogram">RW</span><div class="team-info"><small>TEAM 03</small><h3>RAVI WARRIORS</h3><p class="team-owner">OWNER <strong>PINNINTI RAVI KUMAR</strong></p></div><span class="tile-arrow" aria-hidden="true">↗</span></article>
+        <article class="team-tile reveal"><span class="tile-no">04</span><span class="tile-emblem team-monogram">SK</span><div class="team-info"><small>TEAM 04</small><h3>SRI KINGS</h3><p class="team-owner">OWNER <strong>MADDI SRI RAMULU</strong></p></div><span class="tile-arrow" aria-hidden="true">↗</span></article>
+        <article class="team-tile reveal"><span class="tile-no">05</span><span class="tile-emblem team-monogram">VC</span><div class="team-info"><small>TEAM 05</small><h3>VASU CHALLENGERS</h3><p class="team-owner">OWNER <strong>PINNINTI VASU</strong></p></div><span class="tile-arrow" aria-hidden="true">↗</span></article>
+        <article class="team-tile reveal"><span class="tile-no">06</span><span class="tile-emblem team-monogram">CB</span><div class="team-info"><small>TEAM 06</small><h3>THE CREATIVE BOOTH XI'S</h3><p class="team-owner">OWNER <strong>KODETI NAGA RAJU</strong></p></div><span class="tile-arrow" aria-hidden="true">↗</span></article>
+      </div>
     </section>
 
-    <script>
-        window.addEventListener('load', () => {
-            document.getElementById('loader').classList.add('loader-hidden');
-        });
-    </script>
+    <section class="prizes-section section-pad reveal" id="prizes">
+      <div class="section-heading">
+        <div><div class="section-kicker">THE REWARDS <span> / 2027</span></div><h2>Play for<br><em>honour.</em></h2></div>
+        <p>Prize distribution announced by the tournament organisers.</p>
+      </div>
+      <div class="prize-grid">
+        <article class="prize-card prize-first">
+          <div class="prize-top"><span>CHAMPIONS</span><span aria-hidden="true">✦</span></div>
+          <strong class="prize-amount">₹48,000</strong><h3>FIRST PRIZE</h3>
+          <div class="prize-split"><span>WINNING TEAM<b>₹43,000</b></span><span>PLAYERS<b>₹5,000</b></span></div>
+        </article>
+        <article class="prize-card prize-second">
+          <div class="prize-top"><span>RUNNERS-UP</span><span aria-hidden="true">✦</span></div>
+          <strong class="prize-amount">₹20,000</strong><h3>SECOND PRIZE</h3>
+          <div class="prize-sponsor"><div><span>PERSONAL CONTRIBUTION</span><b>BOGI SANKARRAO</b><span>Sarpanch, Gadelavalasa</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="updates-section section-pad reveal" id="updates">
+      <div class="updates-panel">
+        <div><div class="section-kicker">FOLLOW THE TOURNAMENT</div><h2>Stay in<br><em>the game.</em></h2><p>Follow the official Syndicate Gadelavalasa Instagram handle for tournament announcements and updates.</p><a class="button button-lime" href="https://www.instagram.com/syndicategadelavalasa.official/" target="_blank" rel="noopener noreferrer">OPEN INSTAGRAM <span>↗</span></a></div>
+        <div class="ig-orbit" aria-hidden="true"><i></i><i></i><i></i><div class="ig-orbit-core">SG</div></div>
+      </div>
+    </section>
+
+    <section class="credits-strip section-pad reveal" aria-label="Tournament and development credits">
+      <article class="credit-card"><img src="assets/creative-booth-logo.jpeg" alt="The Creative Booth"><div><small>DESIGNED &amp; DEVELOPED BY</small><strong>THE CREATIVE BOOTH</strong><span>Technical management by Sai Gunupuru</span></div></article>
+      <article class="credit-card"><span class="credit-symbol" aria-hidden="true">✳</span><div><small>ORGANISED BY</small><strong>SYNDICATE YOUTH</strong><span>Official tournament organiser</span></div></article>
+      <article class="credit-card"><span class="credit-symbol" aria-hidden="true">◆</span><div><small>TOURNAMENT MANAGED BY</small><strong>BHANU BONNADA</strong><span>Syndicate Gadelavalasa 2027</span></div></article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>SYNDICATE GADELAVALASA</strong><br>Memorial Tournament of Sri Bogi Sambamoorthy Garu</p>
+    <p>Sponsored by Bogi Sankarrao · Sarpanch, Gadelavalasa</p>
+    <div class="footer-bottom"><span>13—14 JANUARY 2027</span><span>8 OVERS PER INNINGS</span><span>DESIGNED &amp; DEVELOPED BY <b>THE CREATIVE BOOTH</b></span></div>
+  </footer>
+  <script src="redesign.js"></script>
 </body>
 </html>
