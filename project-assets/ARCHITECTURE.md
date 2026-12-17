@@ -44,7 +44,7 @@ Before finalizing the system, I need confirmation on:
 - [x] Squad size: 12 members per team
 - [x] Player eligibility: Only Gadelavalasa & Reddiyavalasa players
 - [x] Player auction base price: ₹200 per player
-- [ ] Team names: Not yet fixed (to be provided)
+- [x] Team names and owners confirmed: Jagan Strikers (Jagan Mohan Rao Bonnada); Singam Super Heros (Yandrapu Sankar Rao); Ravi Warriors (Pinninti Ravi Kumar); Sri Kings (Maddi Sri Ramulu); Vasu Challengers (Pinninti Vasu); The Creative Booth XI's (Kodeti Naga Raju).
 - [ ] Confirmation of financial discrepancy (₹15,000 gap)
 
 ## Development Instructions
