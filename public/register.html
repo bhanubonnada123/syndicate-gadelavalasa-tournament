@@ -1,126 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Player Registration | Syndicate Gadelavalasa 2027</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b18">
+  <title>Player Registration | Syndicate Gadelavalasa 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="redesign.css">
+  <link rel="stylesheet" href="tournament.css">
 </head>
-<body>
-    <div id="loader" class="loader">
-        <div class="spinner"></div>
-        <div class="logo-container">
-            <img src="../project-assets/tournament/logo.png" alt="Syndicate Gadelavalasa" class="logo">
-        </div>
-        <p class="loader-text">PLAYER REGISTRATION</p>
-    </div>
-
-    <header class="header">
-        <div class="container">
-            <a href="index.html" class="logo-link">
-                <img src="../project-assets/tournament/logo.png" alt="Syndicate Gadelavalasa" class="logo-img">
-                <span class="logo-text">SYNDICATE GADELAVALASA</span>
-            </a>
-            <nav class="main-nav">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="teams.html" class="nav-link">Teams</a>
-                <a href="fixtures.html" class="nav-link">Fixtures</a>
-                <a href="live-scores.html" class="nav-link">Live Scores</a>
-                <a href="points.html" class="nav-link">Points Table</a>
-                <a href="gallery.html" class="nav-link">Gallery</a>
-                <a href="register.html" class="nav-link active">Register</a>
-            </nav>
-        </div>
-    </header>
-
-    <section class="registration-page">
-        <div class="container">
-            <div class="registration-hero">
-                <h1>PLAYER REGISTRATION</h1>
-                <p>Syndicate Gadelavalasa Memorial Cricket Tournament 2027</p>
-                <p style="color: var(--gold); font-weight: 700;">Deadline: 27 December 2026 | Fee: ₹200</p>
-            </div>
-
-            <div class="form-container">
-                <form id="player-registration" novalidate>
-                    <div class="form-group">
-                        <label class="form-label">Player Full Name <span class="required">*</span></label>
-                        <input type="text" name="name" class="form-input" autocomplete="name" required maxlength="100" placeholder="Enter player name">
-                    </div>
-
-                    <div class="form-group">
-                        <label class="form-label">Player Phone Number <span class="required">*</span></label>
-                        <input type="tel" name="phone" class="form-input" autocomplete="tel" inputmode="tel" required pattern="[0-9+() -]{10,16}" placeholder="10-digit mobile number">
-                    </div>
-
-                    <div class="form-row">
-                        <div class="form-group-half">
-                            <label class="form-label">Village Name <span class="required">*</span></label>
-                            <select name="village" id="village-select" class="form-input" required>
-                                <option value="">Select village</option>
-                                <option value="Gadelavalasa">Gadelavalasa</option>
-                                <option value="Reddiyavalasa">Reddiyavalasa</option>
-                            </select>
-                        </div>
-                        <div class="form-group-half" id="street-field" style="display: none;">
-                            <label class="form-label">Street Name <span class="required">*</span></label>
-                            <select name="street" class="form-input">
-                                <option value="">Select street</option>
-                                <option value="BC Colony">BC Colony</option>
-                                <option value="SC Colony">SC Colony</option>
-                                <option value="Pedda Veedhi">Pedda Veedhi</option>
-                                <option value="Kotha Veedhi">Kotha Veedhi</option>
-                                <option value="Nadimi Veedhi">Nadimi Veedhi</option>
-                                <option value="Ramayyapeta">Ramayyapeta</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="form-label">Payment Option <span class="required">*</span></label>
-                        <select name="payment-option" class="form-input" required>
-                            <option value="">Choose payment option</option>
-                            <option value="cash">Cash to organizer</option>
-                            <option value="pay-later">Pay Later</option>
-                        </select>
-                        <p class="helper-text">Registration fee: ₹200 | Status starts as Pending until organizer verifies receipt.</p>
-                    </div>
-
-                    <button type="submit" class="btn-submit">Complete Registration <i class="fas fa-arrow-right"></i></button>
-                    <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
-                </form>
-            </div>
-        </div>
+<body class="registration-body">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Syndicate Gadelavalasa home"><span class="brand-mark">SG</span><span class="brand-copy"><b>SYNDICATE</b><small>GADELAVALASA</small></span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html#about">Tournament</a><a href="index.html#teams">Teams</a><a class="nav-registration" href="register.html">Player registration <span>↗</span></a>
+    </nav>
+  </header>
+  <main class="registration-main">
+    <a class="registration-back" href="index.html">← Back to tournament</a>
+    <section class="registration-card" aria-labelledby="registration-title">
+      <p class="section-kicker">SYNDICATE GADELAVALASA <span> / 2027</span></p>
+      <h1 id="registration-title">PLAYER<br><em>REGISTRATION</em></h1>
+      <p class="registration-intro">Memorial Tournament of Sri Bogi Sambamoorthy Garu</p>
+      <div class="registration-facts"><span>DEADLINE <b>27 DEC 2026</b></span><span>FEE <b>₹200</b></span></div>
+      <form id="player-registration" novalidate>
+        <label class="registration-field">Player name <span>*</span><input type="text" name="name" autocomplete="name" required maxlength="100" placeholder="Enter full name"></label>
+        <label class="registration-field">Phone number <span>*</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" required pattern="[0-9+() -]{10,16}" placeholder="10-digit mobile number"></label>
+        <label class="registration-field">Village <span>*</span><select name="village" id="village-select" required><option value="">Choose village</option><option value="Gadelavalasa">Gadelavalasa</option><option value="Reddiyavalasa">Reddiyavalasa</option></select></label>
+        <label class="registration-field" id="street-field" hidden>Street <span>*</span><select name="street"><option value="">Choose street</option><option value="BC Colony">BC Colony</option><option value="SC Colony">SC Colony</option><option value="Pedda Veedhi">Pedda Veedhi</option><option value="Kotha Veedhi">Kotha Veedhi</option><option value="Nadimi Veedhi">Nadimi Veedhi</option><option value="Ramayyapeta">Ramayyapeta</option></select></label>
+        <label class="registration-field">Payment option <span>*</span><select name="payment_option" required><option value="">Choose payment option</option><option value="cash">Cash to organiser</option><option value="pay_later">Pay later</option></select></label>
+        <label class="registration-trap" aria-hidden="true">Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        <p class="registration-help">Payment status remains Pending until the organiser confirms the ₹200 fee.</p>
+        <button class="button button-lime registration-submit" type="submit">COMPLETE REGISTRATION <span>↗</span></button>
+        <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
     </section>
-
-    <footer class="register-footer">
-        <div class="container">
-            <p>Organised by Syndicate Youth</p>
-            <p>Designed & Developed by <a href="https://thecreativebooth.com" target="_blank">The Creative Booth</a></p>
-        </div>
-    </footer>
-
-    <script>
-        const villageSelect = document.getElementById('village-select');
-        const streetField = document.getElementById('street-field');
-
-        villageSelect.addEventListener('change', function() {
-            if (this.value === 'Gadelavalasa') {
-                streetField.style.display = 'block';
-                streetField.querySelector('select').required = true;
-            } else {
-                streetField.style.display = 'none';
-                streetField.querySelector('select').required = false;
-            }
-        });
-
-        document.getElementById('player-registration').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const formMessage = document.getElementById('form-message');
-            formMessage.textContent = 'Connecting to Syndicate Management Sheet...';
-            formMessage.style.color = 'var(--gold)';
-        });
-    </script>
+  </main>
+  <footer class="site-footer registration-footer">
+    <p>Organised by Syndicate Youth · Tournament managed by Bhanu Bonnada</p>
+    <p>Technically managed by Sai Gunupuru</p>
+    <div class="footer-bottom"><span>DESIGNED &amp; DEVELOPED BY <b>THE CREATIVE BOOTH</b></span><span>PLAYER CONTACTS ARE USED FOR TOURNAMENT REGISTRATION FOLLOW-UP</span></div>
+  </footer>
+  <script src="config.js"></script>
+  <script src="register.js"></script>
 </body>
 </html>
