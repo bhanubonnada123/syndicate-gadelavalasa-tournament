@@ -81,7 +81,7 @@ const tournamentData = {
         { id: 3, name: 'RAVI WARRIORS', owner: 'PINNINTI RAVI KUMAR' },
         { id: 4, name: 'SRI KINGS', owner: 'MADDI SRI RAMULU' },
         { id: 5, name: 'VASU CHALLENGERS', owner: 'PINNINTI VASU' },
-        { id: 6, name: 'THE CREATIVE BOOTH XI\\'S', owner: 'KODETI NAGA RAJU' }
+            { id: 6, name: "THE CREATIVE BOOTH XI'S", owner: 'KODETI NAGA RAJU' }
     ],
     fixtures: [],
     points: [],
