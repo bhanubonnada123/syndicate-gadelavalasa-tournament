@@ -114,7 +114,7 @@ class FranchiseManager {
             { id: 3, name: 'RAVI WARRIORS', owner: 'PINNINTI RAVI KUMAR', budget_remaining: 15000, total_spent: 0 },
             { id: 4, name: 'SRI KINGS', owner: 'MADDI SRI RAMULU', budget_remaining: 15000, total_spent: 0 },
             { id: 5, name: 'VASU CHALLENGERS', owner: 'PINNINTI VASU', budget_remaining: 15000, total_spent: 0 },
-            { id: 6, name: 'THE CREATIVE BOOTH XI\\'S', owner: 'KODETI NAGA RAJU', budget_remaining: 15000, total_spent: 0 }
+            { id: 6, name: "THE CREATIVE BOOTH XI'S", owner: 'KODETI NAGA RAJU', budget_remaining: 15000, total_spent: 0 }
         ];
     }
 
@@ -230,7 +230,7 @@ class PointsTableManager {
         this.matches = [];
     }
 
-    calculatePoints(oversPerSide = 8, points = { win: 2, noResult: 1 }): number {
+    calculatePoints(oversPerSide = 8, points = { win: 2, noResult: 1 }) {
         // Points calculation based on match result
         // This would be populated from match results in a real system
         return 0;
